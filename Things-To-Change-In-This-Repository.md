@@ -1,0 +1,2 @@
+- Write Unit Tests for every interpolation type
+(Even though all interpolators work as expected, there should be an option to test all interpolators [step 0.05 or something] to identify errors if there is a code update)
